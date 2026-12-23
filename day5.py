@@ -70,10 +70,22 @@
 #     num(n-1)
 # num(10)
 
-def fact(n):
-    if n == 0 or n ==1:
-        return n
-    return n*fact(n-1)
-print(fact(5))
+# def fact(n):
+#     if n == 0 or n ==1:
+#         return n
+#     return n*fact(n-1)
+# print(fact(5))
+digit = 0
+def reverse(n,ans = 0):
+    if n == 0:
+        return ans
+    global digit
+    digit = n%10
+    ans = ans*10 + digit
+    return  reverse(n//10,ans)
+print(reverse(1234))
+
+
+
 
     
